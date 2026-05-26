@@ -1,0 +1,147 @@
+═══════════════════════════════════════════════════════════════════════════════
+                    ATM MACHINE - QUICK START GUIDE
+═══════════════════════════════════════════════════════════════════════════════
+
+🚀 QUICK START
+─────────────────────────────────────────────────────────────────────────────
+1. Compile:  make
+2. Run:      make run  or  ./atm_machine
+3. Exit:     Press Ctrl+C or select Exit from menu
+
+─────────────────────────────────────────────────────────────────────────────
+
+👨‍💼 ADMIN LOGINS (Full System Control)
+─────────────────────────────────────────────────────────────────────────────
+Admin One:    Account: ADMIN001  |  PIN: 1111
+Admin Two:    Account: ADMIN002  |  PIN: 2222
+
+Admin Capabilities:
+  ✓ View all users and their balances
+  ✓ Delete user accounts
+  ✓ Update/reset user PINs
+  ✓ Reset user balances
+  ✓ Perform regular banking operations
+
+─────────────────────────────────────────────────────────────────────────────
+
+👤 REGULAR USER LOGINS (Banking Operations)
+─────────────────────────────────────────────────────────────────────────────
+User 1:  John Doe       Account: ACC001  |  PIN: 1234  |  Balance: $5,000.00
+User 2:  Jane Smith     Account: ACC002  |  PIN: 5678  |  Balance: $8,500.00
+User 3:  Mike Johnson   Account: ACC003  |  PIN: 9012  |  Balance: $3,200.00
+User 4:  Sarah Williams Account: ACC004  |  PIN: 3456  |  Balance: $12,000.00
+User 5:  David Brown    Account: ACC005  |  PIN: 7890  |  Balance: $4,500.00
+
+User Capabilities:
+  ✓ Check account balance
+  ✓ Deposit money
+  ✓ Withdraw money
+  ✓ Transfer to another account
+  ✓ View account information
+  ✓ Change PIN
+
+─────────────────────────────────────────────────────────────────────────────
+
+💡 SAMPLE TRANSACTIONS
+─────────────────────────────────────────────────────────────────────────────
+
+Deposit Example:
+  Login: ACC001 / 1234
+  Menu: Select Option 2 (Deposit)
+  Enter Amount: 500
+  Result: Balance changes to $5,500.00
+
+Withdraw Example:
+  Login: ACC001 / 1234
+  Menu: Select Option 3 (Withdraw)
+  Enter Amount: 200
+  Result: Balance changes to $5,300.00 (after deposit)
+
+Transfer Example:
+  Login: ACC001 / 1234
+  Menu: Select Option 4 (Transfer)
+  Recipient Account: ACC002
+  Amount: 100
+  Result: ACC001 balance -$100, ACC002 balance +$100
+
+─────────────────────────────────────────────────────────────────────────────
+
+🛠️ MAKE COMMANDS
+─────────────────────────────────────────────────────────────────────────────
+make            → Compile the project
+make run        → Compile and run
+make clean      → Remove object files and executable
+make rebuild    → Clean and recompile
+
+─────────────────────────────────────────────────────────────────────────────
+
+📁 PROJECT FILES
+─────────────────────────────────────────────────────────────────────────────
+main.cpp        → Main program with menu system (254 lines)
+user.h/cpp      → User class definition (15 lines)
+admin.h/cpp     → Admin class definition (15 lines)
+atm.h/cpp       → ATM system core (185 lines)
+Makefile        → Build configuration
+README.md       → Complete documentation
+atm_machine     → Compiled executable
+
+─────────────────────────────────────────────────────────────────────────────
+
+✨ KEY FEATURES
+─────────────────────────────────────────────────────────────────────────────
+✓ Object-Oriented Design with inheritance
+✓ Secure PIN-based authentication
+✓ Admin-only access control
+✓ Real-time balance updates
+✓ Fund transfer between accounts
+✓ Multiple user management
+✓ Beautiful formatted UI
+✓ Input validation
+✓ Easy to compile and run
+
+─────────────────────────────────────────────────────────────────────────────
+
+🔒 SECURITY FEATURES
+─────────────────────────────────────────────────────────────────────────────
+• PIN-based authentication (4-digit codes)
+• Account number verification
+• Admin-only functions protected
+• Balance validation before transactions
+• Logout clears session
+
+─────────────────────────────────────────────────────────────────────────────
+
+❓ TROUBLESHOOTING
+─────────────────────────────────────────────────────────────────────────────
+Issue: "make: command not found"
+Fix: Install build tools → sudo apt-get install build-essential
+
+Issue: "g++: command not found"
+Fix: Install g++ → sudo apt-get install g++
+
+Issue: Permission denied when running
+Fix: chmod +x atm_machine
+
+Issue: Compilation errors
+Fix: make clean && make rebuild
+
+─────────────────────────────────────────────────────────────────────────────
+
+🎯 TESTING CHECKLIST
+─────────────────────────────────────────────────────────────────────────────
+□ User login with correct credentials
+□ User login with incorrect credentials (should fail)
+□ Check balance for regular user
+□ Deposit money
+□ Withdraw money (sufficient balance)
+□ Withdraw money (insufficient balance - should fail)
+□ Transfer money between accounts
+□ Admin can view all users
+□ Admin can update user PIN
+□ Admin can reset balance
+□ Change user PIN
+□ Logout and re-login with new PIN
+
+═══════════════════════════════════════════════════════════════════════════════
+                        Ready to use! Enjoy!
+═══════════════════════════════════════════════════════════════════════════════
